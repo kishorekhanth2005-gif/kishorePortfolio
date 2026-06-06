@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "portfolio-demo-7d3b0"
+  },
+  "targets": {
+    "portfolio-demo-7d3b0": {
+      "hosting": {
+        "kishore-port07": [
+          "portfolio-demo-7d3b0"
+        ]
+      }
+    }
+  }
+}
